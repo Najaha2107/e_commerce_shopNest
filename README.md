@@ -24,3 +24,4 @@ npm run build
 ```
 
 The production bundle is generated in `dist`. To deploy on Netlify, create a new site from this repository, set the base directory to `assigment_6/shopnest` if deploying from the repository root, set the build command to `npm run build`, and the publish directory to `dist`. Add `VITE_PRODUCTS_API_URL` to the site's environment variables when using the Phase 4 backend. `public/_redirects` is included so direct visits and refreshes on React Router routes are served by the app.
+# e_commerce_shopNest
